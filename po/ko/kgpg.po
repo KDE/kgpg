@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 03:15+0000\n"
 "PO-Revision-Date: 2026-10-03 23:41+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -4393,14 +4393,14 @@ msgstr[0] "<p><b>암구호가 틀렸습니다</b>. 기회가 %1번 남았습니�
 msgid "Got Passphrase"
 msgstr "암구호를 받음"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, kde-kuit-format
 msgctxt ""
 "@info first argument is formatted date, second argument is formatted time"
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "<para>서명이 %1 %2에 생성됨</para>"
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
 msgid ""
@@ -4410,7 +4410,7 @@ msgstr ""
 "<para>정상적인 서명<nl/>서명자: <emphasis strong='true'>%1</emphasis><nl/>키 "
 "ID: %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4420,13 +4420,13 @@ msgstr ""
 "<para>정상적인 서명<nl/>서명자: <emphasis strong='true'>%1 <email>%2</"
 "email></emphasis><nl/>키 ID: %3</para>"
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No signature found."
 msgstr "서명이 없습니다."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4436,7 +4436,7 @@ msgstr ""
 "<para>정상적인 서명<nl/>서명자: <emphasis strong='true'>%1</emphasis><nl/>키 "
 "ID: %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4446,7 +4446,7 @@ msgstr ""
 "<para>정상적인 서명<nl/>서명자: <emphasis strong='true'>%1 <email>%2</"
 "email></emphasis><nl/>키 ID: %3<nl/></para>"
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4458,13 +4458,13 @@ msgstr ""
 "ID: %2<nl/><nl/><emphasis strong='true'>파일이 잘못되었습니다</emphasis></"
 "para>"
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<para>서명이 올바르지만 키를 신뢰할 수 없습니다</para>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, and the key is ultimately trusted</para>"

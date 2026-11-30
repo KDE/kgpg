@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 03:15+0000\n"
 "PO-Revision-Date: 2026-08-06 07:13-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -4562,14 +4562,14 @@ msgstr[1] "<p><b>Senha incorreta</b>. Você ainda tem %1 tentativas.</p>"
 msgid "Got Passphrase"
 msgstr "Obter a senha"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, kde-kuit-format
 msgctxt ""
 "@info first argument is formatted date, second argument is formatted time"
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "<para>A assinatura foi criada em %1 às %2</para>"
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
 msgid ""
@@ -4579,7 +4579,7 @@ msgstr ""
 "<para>Assinatura válida de:<nl/><emphasis strong='true'>%1</emphasis><nl/>ID "
 "da chave: %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4589,13 +4589,13 @@ msgstr ""
 "<para>Assinatura válida de:<nl/><emphasis strong='true'>%1 <email>%2</"
 "email></emphasis><nl/>ID da chave: %3</para>"
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No signature found."
 msgstr "Nenhuma assinatura encontrada."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4605,7 +4605,7 @@ msgstr ""
 "<para>Assinatura válida de:<nl/><emphasis strong='true'>%1</emphasis><nl/>ID "
 "da chave: %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4615,7 +4615,7 @@ msgstr ""
 "<para>Assinatura válida de:<nl/><emphasis strong='true'>%1 <email>%2</"
 "email></emphasis><nl/>ID da chave: %3<nl/></para>"
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4627,13 +4627,13 @@ msgstr ""
 ">ID da chave: %2<nl/><nl/><emphasis strong='true'>O arquivo está corrompido</"
 "emphasis></para>"
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<para>A assinatura é válida, mas a chave não é confiável</para>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, and the key is ultimately trusted</para>"
