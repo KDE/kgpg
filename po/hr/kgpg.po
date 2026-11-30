@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2011-07-22 17:00+0200\n"
 "Last-Translator: Marko Dimjašević <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -4625,7 +4625,7 @@ msgstr[2] "<p><b>Neispravan tajni izraz</b>. Imate još %1 pokušaja.</p>"
 msgid "Got Passphrase"
 msgstr "Unesite tajni izraz"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, fuzzy, kde-kuit-format
 #| msgid "Bad passphrase, signature was not created."
 msgctxt ""
@@ -4633,7 +4633,7 @@ msgctxt ""
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "Neispravna lozinka, potpis nije kreiran"
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br /><b>%1</b><br />Key ID: %2<br /></qt>"
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
@@ -4642,7 +4642,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>Valjan potpis od:<br /><b>%1</b><br />ID ključa: %2<br /></qt>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4650,14 +4650,14 @@ msgid ""
 "emphasis><nl/>Key ID: %3</para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "No signature found."
 msgctxt "@info"
 msgid "No signature found."
 msgstr "Nije pronađen potpis."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br /><b>%1</b><br />Key ID: %2<br /></qt>"
 msgctxt "@info"
@@ -4666,7 +4666,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>Valjan potpis od:<br /><b>%1</b><br />ID ključa: %2<br /></qt>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4674,7 +4674,7 @@ msgid ""
 "emphasis><nl/>Key ID: %3<nl/></para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4683,14 +4683,14 @@ msgid ""
 "para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>The signature is valid, but the key is untrusted<br /></qt>"
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<qt>Potpis je valjan, no ne vjeruje se ključu<br /></qt>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt>The signature is valid, and the key is ultimately trusted<br /></qt>"

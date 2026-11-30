@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2026-09-15 14:23+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -4343,14 +4343,14 @@ msgstr[0] "<p><b>不正確的密語</b>。您還剩下 %1 次嘗試的機會。<
 msgid "Got Passphrase"
 msgstr "已取得密碼片語"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, kde-kuit-format
 msgctxt ""
 "@info first argument is formatted date, second argument is formatted time"
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "<para>簽章建立於 %1 %2</para>"
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
 msgid ""
@@ -4360,7 +4360,7 @@ msgstr ""
 "<para>良好的簽章來自：<nl/><emphasis strong='true'>%1</emphasis><nl/>金鑰 "
 "ID： %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4370,13 +4370,13 @@ msgstr ""
 "<para>良好的簽章來自：<nl/><emphasis strong='true'>%1 <email>%2</email></"
 "emphasis><nl/>金鑰 ID： %3</para>"
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No signature found."
 msgstr "找不到簽章。"
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4386,7 +4386,7 @@ msgstr ""
 "<para>良好的簽章來自：<nl/><emphasis strong='true'>%1</emphasis><nl/>金鑰 "
 "ID： %2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4396,7 +4396,7 @@ msgstr ""
 "<para>良好的簽章來自：<nl/><emphasis strong='true'>%1 <email>%2</email></"
 "emphasis><nl/>金鑰 ID： %3<nl/></para>"
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4407,13 +4407,13 @@ msgstr ""
 "<para><emphasis strong='true'>不良的簽章</emphasis> 來自於：<nl/> %1<nl/>金"
 "鑰 ID：%2<nl/><nl/><emphasis strong='true'>檔案已損毀</emphasis></para>"
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<para>該簽章是有效的，但是金鑰不被信任。</para>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, and the key is ultimately trusted</para>"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2026-10-04 23:13+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -4674,7 +4674,7 @@ msgstr[3] "<p><b>Loša lozinka</b>. Imate još jedan pokušaj.</p>"
 msgid "Got Passphrase"
 msgstr "Lozinka dobijena"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, kde-kuit-format
 msgctxt ""
 "@info first argument is formatted date, second argument is formatted time"
@@ -4683,7 +4683,7 @@ msgstr ""
 "<para>Potpis je načinjen %1 u %2</para>|/|<para>Potpis je načinjen $[na-"
 "riječ %1 gen] u %2</para>"
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
 msgid ""
@@ -4693,7 +4693,7 @@ msgstr ""
 "<para>Dobar potpis:<nl/><emphasis strong='true'>%1</emphasis><nl/>ID ključa: "
 "%2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4703,13 +4703,13 @@ msgstr ""
 "<para>Dobar potpis:<nl/><emphasis strong='true'>%1 <email>%2</email></"
 "emphasis><nl/>ID ključa: %3</para>"
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No signature found."
 msgstr "Potpis nije pronađen."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4719,7 +4719,7 @@ msgstr ""
 "<para>Dobar potpis:<nl/><emphasis strong='true'>%1</emphasis><nl/>ID ključa: "
 "%2<nl/></para>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4729,7 +4729,7 @@ msgstr ""
 "<para>Dobar potpis:<nl/><emphasis strong='true'>%1 <email>%2</email></"
 "emphasis><nl/>ID ključa: %3<nl/></para>"
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4740,13 +4740,13 @@ msgstr ""
 "<para><emphasis strong='true'>LOŠ potpis</emphasis>:<nl/> %1<nl/>ID ključa: "
 "%2<nl/><nl/><emphasis strong='true'>Fajl je iskvaren.</emphasis></para>"
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<para>Potpis je valjan, ali je ključ nepouzdan.</para>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>The signature is valid, and the key is ultimately trusted</para>"

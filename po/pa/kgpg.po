@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2024-02-04 10:27-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -4399,14 +4399,14 @@ msgstr[1] "<p><b>ਗਲਤ ਪੈਰਾ ਹੈ</b>। ਤੁਹਾਡੇ ਕੋ�
 msgid "Got Passphrase"
 msgstr "ਪ੍ਹੈਰਾ ਦਿਓ"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, kde-kuit-format
 msgctxt ""
 "@info first argument is formatted date, second argument is formatted time"
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br><b>%1</b><br>Key ID: %2</qt>"
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
@@ -4415,7 +4415,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>ਚੰਗੇ ਦਸਤਖਤ:<br><b>%1</b><br>ਕੁੰਜੀ ID: %2</qt>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4423,14 +4423,14 @@ msgid ""
 "emphasis><nl/>Key ID: %3</para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "No signature found."
 msgctxt "@info"
 msgid "No signature found."
 msgstr "ਕੋਈ ਦਸਤਖਤ ਨਹੀਂ ਮਿਲੇ।"
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br><b>%1</b><br>Key ID: %2</qt>"
 msgctxt "@info"
@@ -4439,7 +4439,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>ਚੰਗੇ ਦਸਤਖਤ:<br><b>%1</b><br>ਕੁੰਜੀ ID: %2</qt>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4447,7 +4447,7 @@ msgid ""
 "emphasis><nl/>Key ID: %3<nl/></para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4456,14 +4456,14 @@ msgid ""
 "para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, fuzzy, kde-kuit-format
 #| msgid "The signature is valid, but the key is untrusted"
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "ਦਸਤਖਤ ਸਹੀਂ ਹਨ, ਪਰ ਕੁੰਜੀ ਭਰੋਸੇਯੋਗ ਨਹੀਂ ਹੈ"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, fuzzy, kde-kuit-format
 #| msgid "The signature is valid, and the key is ultimately trusted"
 msgctxt "@info"

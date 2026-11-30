@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2014-06-15 15:41+0200\n"
 "Last-Translator: Balázs Úr <urbalazs@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -4605,7 +4605,7 @@ msgstr[1] ""
 msgid "Got Passphrase"
 msgstr "Kapott jelszó"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, fuzzy, kde-kuit-format
 #| msgctxt ""
 #| "first argument is formatted date, second argument is formatted time"
@@ -4615,7 +4615,7 @@ msgctxt ""
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "Az aláírás létrehozásának ideje: %1 %2."
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br /><b>%1</b><br />Key ID: %2<br /></qt>"
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
@@ -4625,7 +4625,7 @@ msgid ""
 msgstr ""
 "<qt>Jó aláírás innen:<br /><b>%1</b><br />Kulcsazonosító: %2<br /></qt>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4633,14 +4633,14 @@ msgid ""
 "emphasis><nl/>Key ID: %3</para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "No signature found."
 msgctxt "@info"
 msgid "No signature found."
 msgstr "Nem található aláírás."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Good signature from:<br /><b>%1</b><br />Key ID: %2<br /></qt>"
 msgctxt "@info"
@@ -4650,7 +4650,7 @@ msgid ""
 msgstr ""
 "<qt>Jó aláírás innen:<br /><b>%1</b><br />Kulcsazonosító: %2<br /></qt>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4658,7 +4658,7 @@ msgid ""
 "emphasis><nl/>Key ID: %3<nl/></para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4667,14 +4667,14 @@ msgid ""
 "para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>The signature is valid, but the key is untrusted<br /></qt>"
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "<qt>Az aláírás érvényes, de a kulcs nem megbízható<br /></qt>"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt>The signature is valid, and the key is ultimately trusted<br /></qt>"

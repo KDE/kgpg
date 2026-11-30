@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"POT-Creation-Date: 2026-11-30 01:06+0000\n"
 "PO-Revision-Date: 2012-01-13 10:54+0330\n"
 "Last-Translator: Mohammad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -4595,7 +4595,7 @@ msgstr[1] ""
 msgid "Got Passphrase"
 msgstr "وارد کردن عبارت عبور برای  <b>%1</b>"
 
-#: transactions/kgpgverify.cpp:86
+#: transactions/kgpgverify.cpp:87
 #, fuzzy, kde-kuit-format
 #| msgid "Bad passphrase, signature was not created."
 msgctxt ""
@@ -4603,7 +4603,7 @@ msgctxt ""
 msgid "<para>The signature was created at %1 %2</para>"
 msgstr "عبارت عبور بد، امضا ایجاد نشد."
 
-#: transactions/kgpgverify.cpp:122
+#: transactions/kgpgverify.cpp:123
 #, fuzzy, kde-kuit-format
 msgctxt "@info Good signature from: NAME , Key ID: HEXID"
 msgid ""
@@ -4611,7 +4611,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>امضای خوب از:<br /><b>%1</b><br />شناسه کلید : %2</qt>"
 
-#: transactions/kgpgverify.cpp:126
+#: transactions/kgpgverify.cpp:127
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4619,14 +4619,14 @@ msgid ""
 "emphasis><nl/>Key ID: %3</para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:139
+#: transactions/kgpgverify.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "No signature found."
 msgctxt "@info"
 msgid "No signature found."
 msgstr "هیچ امضایی پیدا نشد."
 
-#: transactions/kgpgverify.cpp:156
+#: transactions/kgpgverify.cpp:157
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4634,7 +4634,7 @@ msgid ""
 "ID: %2<nl/></para>"
 msgstr "<qt>امضای خوب از:<br /><b>%1</b><br />شناسه کلید : %2</qt>"
 
-#: transactions/kgpgverify.cpp:160
+#: transactions/kgpgverify.cpp:161
 #, kde-kuit-format
 msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
 msgid ""
@@ -4642,7 +4642,7 @@ msgid ""
 "emphasis><nl/>Key ID: %3<nl/></para>"
 msgstr ""
 
-#: transactions/kgpgverify.cpp:172
+#: transactions/kgpgverify.cpp:173
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt><b>BAD signature</b> from:<br /> %1<br />Key id: %2<br /><br /><b>The "
@@ -4656,14 +4656,14 @@ msgstr ""
 "<qt><b>امضای بد</b> از :<br /> %1<br>شناسه کلید: %2<br /><br /><b>پرونده "
 "خراب است</b></qt>"
 
-#: transactions/kgpgverify.cpp:175
+#: transactions/kgpgverify.cpp:176
 #, fuzzy, kde-kuit-format
 #| msgid "The signature is valid, but the key is untrusted"
 msgctxt "@info"
 msgid "<para>The signature is valid, but the key is untrusted</para>"
 msgstr "امضا معتبر است، اما کلید اعتبار ندارد"
 
-#: transactions/kgpgverify.cpp:177
+#: transactions/kgpgverify.cpp:178
 #, fuzzy, kde-kuit-format
 #| msgid "The signature is valid, and the key is ultimately trusted"
 msgctxt "@info"
