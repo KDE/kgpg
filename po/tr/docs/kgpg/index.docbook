@@ -602,7 +602,7 @@
 </screenshot>
 
 <para
->Bir aramanın tüm sonuçları bu pencerede görüntülenir. Bu resim 244 sonuç görüntüleyen bir “@kde.org” adresi araması gösteriyor. Arama alanını kullanarak görüntülenen liste tek bir anahtara indirilmiş. Bu anahtarın iki eşleşmesi var: Birincil kullanıcı kimliği arama karakter dizisiyle ve diğer kullanıcı kimliklerinden biriyle eşleşiyor.</para>
+>Bir aramanın tüm sonuçları bu pencerede görüntülenir. Bu resim 244 sonuç görüntüleyen bir “@kde.org” adresi araması gösteriyor. Arama alanını kullanarak görüntülenen liste tek bir anahtara indirilmiş. Bu anahtarın iki eşleşmesi var: Birincil kullanıcı kimliği arama dizgesiyle ve diğer kullanıcı kimliklerinden biriyle eşleşiyor.</para>
 
 <para
 >İçe aktarmak için bir veya daha çok anahtar seçebilirsiniz. Bu anahtarların kimlikleri pencerenin altındaki <guilabel
