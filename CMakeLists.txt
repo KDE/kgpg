@@ -43,9 +43,7 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED
   Crash
   DBusAddons
   I18n
-  JobWidgets
   KIO
-  Notifications
   Service
   TextWidgets
   XmlGui
@@ -263,11 +261,9 @@ target_link_libraries(kgpg_lib
     KF6::Crash
     KF6::DBusAddons
     KF6::I18n
-    KF6::JobWidgets
     KF6::KIOCore
     KF6::KIOFileWidgets
     KF6::KIOWidgets
-    KF6::Notifications
     KF6::Service
     KF6::TextWidgets
     KF6::XmlGui
