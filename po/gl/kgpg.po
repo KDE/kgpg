@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2025-01-26 21:13+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -4312,7 +4312,7 @@ msgstr "Xerouse a chave %1"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Xerando un certificado de revogación para a chave %1…"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4322,14 +4322,14 @@ msgstr ""
 "O formato da liña %1 da cadea de resultado da importación non se permite.<nl/"
 ">Consulte o rexistro detallado para máis información."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Non se importou ningunha chave.<br />Consulte o rexistro detallado para máis "
 "información."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4337,7 +4337,7 @@ msgid_plural "<para>%1 keys processed.</para>"
 msgstr[0] "<para>Procesouse %1 chave.</para>"
 msgstr[1] "<para>Procesáronse %1 chaves.</para>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4345,7 +4345,7 @@ msgid_plural "<para>%1 keys without ID.</para>"
 msgstr[0] "<para>Unha chave sen ID.</para>"
 msgstr[1] "<para>%1 chaves sen ID.</para>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4356,7 +4356,7 @@ msgstr[0] ""
 msgstr[1] ""
 "<para><emphasis strong='true'>Importáronse %1 chaves:</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4364,7 +4364,7 @@ msgid_plural "<para>%1 RSA keys imported.</para>"
 msgstr[0] "<para>Importouse unha chave RSA.</para>"
 msgstr[1] "<para>Importáronse %1 chaves RSA.</para>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4372,7 +4372,7 @@ msgid_plural "<para>%1 keys unchanged.</para>"
 msgstr[0] "<para>Unha chave sen cambios.</para>"
 msgstr[1] "<para>%1 chaves sen cambios.</para>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4380,7 +4380,7 @@ msgid_plural "<para>%1 user IDs imported.</para>"
 msgstr[0] "<para>Importouse un identificador de persoa usuaria.</para>"
 msgstr[1] "<para>Importáronse %1 identificadores de persoas usuarias.</para>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4388,7 +4388,7 @@ msgid_plural "<para>%1 subkeys imported.</para>"
 msgstr[0] "<para>Importouse unha subchave.</para>"
 msgstr[1] "<para>Importáronse %1 subchaves.</para>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4396,7 +4396,7 @@ msgid_plural "<para>%1 signatures imported.</para>"
 msgstr[0] "<para>Importouse unha sinatura.</para>"
 msgstr[1] "<para>Importáronse %1 sinaturas.</para>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4404,7 +4404,7 @@ msgid_plural "<para>%1 revocation certificates imported.</para>"
 msgstr[0] "<para>Importouse un certificado de revogación.</para>"
 msgstr[1] "<para>Importáronse %1 certificados de revogación.</para>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4412,7 +4412,7 @@ msgid_plural "<para>%1 secret keys processed.</para>"
 msgstr[0] "<para>Procesouse unha chave secreta.</para>"
 msgstr[1] "<para>Procesáronse %1 chaves secretas.</para>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4426,7 +4426,7 @@ msgstr[1] ""
 "<para><emphasis strong='true'>Importáronse %1 chaves secretas.</emphasis></"
 "para>"
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4434,7 +4434,7 @@ msgid_plural "<para>%1 secret keys unchanged.</para>"
 msgstr[0] "<para>Unha chave secreta sen cambios.</para>"
 msgstr[1] "<para>%1 chaves secretas sen cambios.</para>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4442,7 +4442,7 @@ msgid_plural "<para>%1 secret keys not imported.</para>"
 msgstr[0] "<para>Unha chave secreta non se importou.</para>"
 msgstr[1] "<para>%1 chaves secretas non se importaron.</para>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4457,54 +4457,54 @@ msgstr ""
 "chave (faga clic duplo nela) e pór a súa autenticación como Completa ou "
 "Absoluta.</para>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr "%1: %2 <email>%3</email>"
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
 msgstr[0] "Nova chave"
 msgstr[1] "Novas chaves"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
 msgstr[0] "Chave con novo identificador de persoa usuaria."
 msgstr[1] "Chaves con novos identificadores de persoas usuarias."
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
 msgstr[0] "Chave con sinaturas novas"
 msgstr[1] "Chaves con sinaturas novas"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
 msgstr[0] "Chave con novas subchaves"
 msgstr[1] "Chaves con novas subchaves"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
 msgstr[0] "Nova chave privada"
 msgstr[1] "Novas chaves privadas"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

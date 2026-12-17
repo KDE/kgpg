@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2024-02-03 12:11+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -4335,7 +4335,7 @@ msgstr "Raktas %1 sugeneruotas"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Sukurti atšaukimo parašą"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Key importing failed. Please see the detailed log for more information."
@@ -4346,12 +4346,12 @@ msgid ""
 msgstr ""
 "Nepavyko importuoti rakto. Daugiau informacijos rasite detaliame įraše."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>%1 key processed.</qt>"
 #| msgid_plural "<qt>%1 keys processed.</qt>"
@@ -4363,7 +4363,7 @@ msgstr[1] "<qt>Apdoroti %1 raktai.</qt>"
 msgstr[2] "<qt>Apdorota %1 raktų.</qt>"
 msgstr[3] "<qt>Apdorotas %1 raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4373,7 +4373,7 @@ msgstr[1] "<qt>Importuoti %1 RSA raktai.</qt>"
 msgstr[2] "<qt>Importuota %1 RSA raktų.</qt>"
 msgstr[3] "<qt>Importuotas %1 RSA raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4384,7 +4384,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One RSA key imported.</qt>"
 #| msgid_plural "<qt><br />%1 RSA keys imported.</qt>"
@@ -4396,7 +4396,7 @@ msgstr[1] "<qt><br />Importuoti %1 RSA raktai.</qt>"
 msgstr[2] "<qt><br />Importuota %1 RSA raktų.</qt>"
 msgstr[3] "<qt><br />Importuotas %1 RSA raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4406,7 +4406,7 @@ msgstr[1] "<qt>Importuoti %1 RSA raktai.</qt>"
 msgstr[2] "<qt>Importuota %1 RSA raktų.</qt>"
 msgstr[3] "<qt>Importuotas %1 RSA raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4416,7 +4416,7 @@ msgstr[1] "<qt>Importuoti %1 parašai.</qt>"
 msgstr[2] "<qt>Importuota %1 parašų.</qt>"
 msgstr[3] "<qt>Importuotas %1 parašas.</qt>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4426,7 +4426,7 @@ msgstr[1] "<qt>Importuoti %1 RSA raktai.</qt>"
 msgstr[2] "<qt>Importuota %1 RSA raktų.</qt>"
 msgstr[3] "<qt>Importuotas %1 RSA raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One signature imported.</qt>"
 #| msgid_plural "<qt><br />%1 signatures imported.</qt>"
@@ -4438,7 +4438,7 @@ msgstr[1] "<qt><br />Importuoti %1 parašai.</qt>"
 msgstr[2] "<qt><br />Importuota %1 parašų.</qt>"
 msgstr[3] "<qt><br />Importuotas %1 parašas.</qt>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4448,7 +4448,7 @@ msgstr[1] "<qt>Importuoti %1 parašai.</qt>"
 msgstr[2] "<qt>Importuota %1 parašų.</qt>"
 msgstr[3] "<qt>Importuotas %1 parašas.</qt>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4458,7 +4458,7 @@ msgstr[1] "<qt>Apdoroti %1 raktai.</qt>"
 msgstr[2] "<qt>Apdorota %1 raktų.</qt>"
 msgstr[3] "<qt>Apdorotas %1 raktas.</qt>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4470,7 +4470,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4480,7 +4480,7 @@ msgstr[1] "<qt><b>Importuoti %1 slaptieji raktai.</b><br/></qt>"
 msgstr[2] "<qt><b>Importuota %1 slaptųjų raktų.</b><br/></qt>"
 msgstr[3] "<qt><b>Importuotas %1 slaptasis raktas.</b><br/></qt>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4490,7 +4490,7 @@ msgstr[1] "<qt><b>Importuoti %1 slaptieji raktai.</b><br/></qt>"
 msgstr[2] "<qt><b>Importuota %1 slaptųjų raktų.</b><br/></qt>"
 msgstr[3] "<qt><b>Importuotas %1 slaptasis raktas.</b><br/></qt>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4500,7 +4500,7 @@ msgid ""
 "(double click on it) and set its trust to Full or Ultimate.</para>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, fuzzy, kde-kuit-format
 #| msgctxt "%1 is the key id, %2 is the name and comment of the key or uid"
 #| msgid "%1: %2"
@@ -4508,13 +4508,13 @@ msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
@@ -4523,7 +4523,7 @@ msgstr[1] "Nauji raktai"
 msgstr[2] "Nauji raktai"
 msgstr[3] "Nauji raktai"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, fuzzy, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
@@ -4532,7 +4532,7 @@ msgstr[1] "Raktas daugiau nebenaudojamas"
 msgstr[2] "Raktas daugiau nebenaudojamas"
 msgstr[3] "Raktas daugiau nebenaudojamas"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
@@ -4541,7 +4541,7 @@ msgstr[1] "Raktai su naujais parašais"
 msgstr[2] "Raktai su naujais parašais"
 msgstr[3] "Raktai su naujais parašais"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
@@ -4550,7 +4550,7 @@ msgstr[1] "Raktai su naujais subraktais"
 msgstr[2] "Raktai su naujais subraktais"
 msgstr[3] "Raktai su naujais subraktais"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
@@ -4559,7 +4559,7 @@ msgstr[1] "Nauji privatūs raktai"
 msgstr[2] "Nauji privatūs raktai"
 msgstr[3] "Nauji privatūs raktai"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

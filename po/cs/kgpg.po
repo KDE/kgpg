@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-08-06 23:18+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -4303,7 +4303,7 @@ msgstr "Klíč %1 byl vygenerován"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Generuji odvolávací certifikát pro klíč %1"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4313,13 +4313,13 @@ msgstr ""
 "Řetězec výsledku importu má nepodporovaný formát na řádku %1.<nl/>Více "
 "informací najdete v podrobném záznamu."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Žádný klíč nebyl importován.<br />Více informací najdete v podrobném záznamu."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4328,7 +4328,7 @@ msgstr[0] "<para>1 klíč zpracován.</para>"
 msgstr[1] "<para>%1 klíče zpracovány.</para>"
 msgstr[2] "<para>%1 klíčů zpracováno.</para>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4337,7 +4337,7 @@ msgstr[0] "<para>Jeden klíč bez ID.</para>"
 msgstr[1] "<para>%1 klíče bez ID.</para>"
 msgstr[2] "<para>%1 klíčů bez ID.</para>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4350,7 +4350,7 @@ msgstr[1] ""
 msgstr[2] ""
 "<para><emphasis strong='true'>Naimportováno %1 klíčů:</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4359,7 +4359,7 @@ msgstr[0] "<para>Naimportován jeden RSA klíč.</para>"
 msgstr[1] "<para>Naimportovány %1 RSA klíče.</para>"
 msgstr[2] "<para>Naimportováno %1 RSA klíčů.</para>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4368,7 +4368,7 @@ msgstr[0] "<para>Jeden klíč nebyl změněn.</para>"
 msgstr[1] "<para>%1 klíče nebyly změněny.</para>"
 msgstr[2] "<para>%1 klíčů nebylo změněno.</para>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4377,7 +4377,7 @@ msgstr[0] "<para>Bylo naimportováno jedno ID uživatele.</para>"
 msgstr[1] "<para>Byla naimportována %1 ID uživatele.</para>"
 msgstr[2] "<para>Bylo naimportováno %1 ID uživatele.</para>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4386,7 +4386,7 @@ msgstr[0] "<para>Byl naimportován jeden podklíč.</para>"
 msgstr[1] "<para>Byly naimportovány %1 podklíče.</para>"
 msgstr[2] "<para>Bylo naimportováno %1 podklíčů.</para>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4395,7 +4395,7 @@ msgstr[0] "<para>Byl naimportován jeden podpis.</para>"
 msgstr[1] "<para>Byly naimportovány %1 podpisy.</para>"
 msgstr[2] "<para>Bylo naimportováno %1 podpisů.</para>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4404,7 +4404,7 @@ msgstr[0] "<para>Byl naimportován jeden odvolávací certifikát.</para>"
 msgstr[1] "<para>Byly naimportovány %1 odvolávací certifikáty.</para>"
 msgstr[2] "<para>Bylo naimportováno %1 odvolávacích certifikátů.</para>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4413,7 +4413,7 @@ msgstr[0] "<para>Byl zpracován jeden tajný klíč.</para>"
 msgstr[1] "<para>Byly zpracovány %1 tajné klíče.</para>"
 msgstr[2] "<para>Bylo zpracováno %1 tajných klíčů.</para>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4430,7 +4430,7 @@ msgstr[2] ""
 "<para><emphasis strong='true'>Bylo naimportováno %1 tajných klíčů.</"
 "emphasis></para>"
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4439,7 +4439,7 @@ msgstr[0] "<para>Jeden tajný klíč nebyl změněn.</para>"
 msgstr[1] "<para>%1 tajné klíče nebyly změněny.</para>"
 msgstr[2] "<para>%1 tajných klíčů nebylo změněno.</para>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4448,7 +4448,7 @@ msgstr[0] "<para>Jeden tajný klíč nebyl naimportován.</para>"
 msgstr[1] "<para>%1 tajné klíče nebyly naimportovány.</para>"
 msgstr[2] "<para>%1 tajných klíčů nebylo naimportováno.</para>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4463,19 +4463,19 @@ msgstr ""
 "podepisování a šifrování, je třeba jej upravit (dvojklik na něm), a nastavit "
 "mu Plnou nebo Maximální důvěryhodnost.</para>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr "%1: %2 <email>%3</email>"
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
@@ -4483,7 +4483,7 @@ msgstr[0] "Nový klíč"
 msgstr[1] "Nové klíče"
 msgstr[2] "Nové klíče"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
@@ -4491,7 +4491,7 @@ msgstr[0] "Klíč s novým ID uživatele"
 msgstr[1] "Klíče s novým ID uživatele"
 msgstr[2] "Klíče s novým ID uživatele"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
@@ -4499,7 +4499,7 @@ msgstr[0] "Klíč s novými podpisy"
 msgstr[1] "Klíče s novými podpisy"
 msgstr[2] "Klíče s novými podpisy"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
@@ -4507,7 +4507,7 @@ msgstr[0] "Klíč s novými podklíči"
 msgstr[1] "Klíče s novými podklíči"
 msgstr[2] "Klíče s novými podklíči"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
@@ -4515,7 +4515,7 @@ msgstr[0] "Nový osobní klíč"
 msgstr[1] "Nové osobní klíče"
 msgstr[2] "Nové osobní klíče"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

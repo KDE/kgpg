@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2024-11-04 16:20+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -4300,7 +4300,7 @@ msgstr "Atslēga „%1“ ir izveidota"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Izveidot atsaukšanas sertifikātu atslēgai „%1“"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4310,13 +4310,13 @@ msgstr ""
 "Importa rezultāta virknē ir neatbalstīts formāts %1. rindā.<br/>Vairāk "
 "informācijas skatiet žurnālā."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Nav importēta neviena atslēga.<br/>Žurnālā pieejama papildu informācija."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4325,7 +4325,7 @@ msgstr[0] "<qt>Apstrādāta %1 atslēga.</qt>"
 msgstr[1] "<qt>Apstrādātas %1 atslēgas.</qt>"
 msgstr[2] "<qt>Apstrādāts %1 atslēgu.</qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4334,7 +4334,7 @@ msgstr[0] "<para>%1 atslēga ir bez ID.</para>"
 msgstr[1] "<para>%1 atslēgas ir bez ID.</para>"
 msgstr[2] "<para>%1 atslēgu ir bez ID.</para>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4347,7 +4347,7 @@ msgstr[1] ""
 msgstr[2] ""
 "<para><emphasis strong='true'>Importēts %1 atslēgu:</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4356,7 +4356,7 @@ msgstr[0] "<para>Importēta %1 RSA atslēga.</para>"
 msgstr[1] "<para>Importētas %1 RSA atslēgas.</para>"
 msgstr[2] "<para>Importēts %1 RSA atslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4365,7 +4365,7 @@ msgstr[0] "<para>Nav izmainīta %1 atslēga.</para>"
 msgstr[1] "<para>Nav izmainītas %1 atslēgas.</para>"
 msgstr[2] "<para>Nav izmainīts %1 atslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4374,7 +4374,7 @@ msgstr[0] "<para>Importēts %1 lietotāja ID.</para>"
 msgstr[1] "<para>Importēti %1 lietotāja ID.</para>"
 msgstr[2] "<para>Importēts %1 lietotāja ID.</para>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4383,7 +4383,7 @@ msgstr[0] "<para>Importēta %1 apakšatslēga.</para>"
 msgstr[1] "<para>Importētas %1 apakšatslēgas.</para>"
 msgstr[2] "<para>Importēts %1 apakšatslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4392,7 +4392,7 @@ msgstr[0] "<para>Importēts %1 paraksts.</para>"
 msgstr[1] "<para>Importēti %1 paraksti.</para>"
 msgstr[2] "<para>Importēts %1 parakstu.</para>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4401,7 +4401,7 @@ msgstr[0] "<para>Importēts %1 atsaukšanas sertifikāts.</para>"
 msgstr[1] "<para>Importēti %1 atsaukšanas sertifikāti.</para>"
 msgstr[2] "<para>Importēts %1 atsaukšanas sertifikātu.</para>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4410,7 +4410,7 @@ msgstr[0] "<para>Apstrādāta %1 slepenā atslēga.</para>"
 msgstr[1] "<para>Apstrādātas %1 slepenās atslēgas.</para>"
 msgstr[2] "<para>Apstrādāts %1 slepeno atslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4425,7 +4425,7 @@ msgstr[1] ""
 msgstr[2] ""
 "<para><emphasis strong='true'>Importēts %1 slepeno atslēgu.</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4434,7 +4434,7 @@ msgstr[0] "<para>Nav izmainīta %1 slepenā atslēga.</para>"
 msgstr[1] "<para>Nav izmainītas %1 slepenās atslēgas.</para>"
 msgstr[2] "<para>Nav izmainīts %1 slepeno atslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4443,7 +4443,7 @@ msgstr[0] "<para>Nav importēta %1 slepenā atslēga.</para>"
 msgstr[1] "<para>Nav importētas %1 slepenās atslēgas.</para>"
 msgstr[2] "<para>Nav importēts %1 slepeno atslēgu.</para>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4458,19 +4458,19 @@ msgstr ""
 "ir jārediģē atslēga (dubultklikšķis uz atslēgas) un jāuzstāda uzticamība uz "
 "pilnu vai absolūtu.</para>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr "%1: %2 <email>%3</email>"
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
@@ -4478,7 +4478,7 @@ msgstr[0] "Jauna atslēga"
 msgstr[1] "Jaunas atslēgas"
 msgstr[2] "Jaunas atslēgas"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
@@ -4486,7 +4486,7 @@ msgstr[0] "Atslēga ar jaunu lietotāja ID"
 msgstr[1] "Atslēgas ar jaunu lietotāja ID"
 msgstr[2] "Atslēgas ar jaunu lietotāja ID"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
@@ -4494,7 +4494,7 @@ msgstr[0] "Atslēga ar jauniem parakstiem"
 msgstr[1] "Atslēgas ar jauniem parakstiem"
 msgstr[2] "Atslēgas ar jauniem parakstiem"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
@@ -4502,7 +4502,7 @@ msgstr[0] "Atslēga ar jaunām apakšatslēgām"
 msgstr[1] "Atslēgas ar jaunām apakšatslēgām"
 msgstr[2] "Atslēgas ar jaunām apakšatslēgām"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
@@ -4510,7 +4510,7 @@ msgstr[0] "Jauna privātā atslēga"
 msgstr[1] "Jaunas privātās atslēgas"
 msgstr[2] "Jaunas privātās atslēgas"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

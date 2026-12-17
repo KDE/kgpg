@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-09-05 11:00+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -4301,7 +4301,7 @@ msgstr "Avain %1 luotu"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Luodaan mitätöintivarmennetta avaimelle %1"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4311,12 +4311,12 @@ msgstr ""
 "Tuonnin tulosjonossa on ei-tuettu muoto rivillä %1.<nl/>Katso lokista "
 "tarkemmat tiedot."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr "Avaimia ei tuotu.<br />Katso lokista yksityiskohtaisemmat tiedot."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4324,7 +4324,7 @@ msgid_plural "<para>%1 keys processed.</para>"
 msgstr[0] "<para>Käsiteltiin %1 avain.</para>"
 msgstr[1] "<para>Käsiteltiin %1 avainta.</para>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4332,7 +4332,7 @@ msgid_plural "<para>%1 keys without ID.</para>"
 msgstr[0] "<para>Yksi tunnukseton avain.</para>"
 msgstr[1] "<para>%1 tunnuksetonta avain.</para>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4341,7 +4341,7 @@ msgid_plural ""
 msgstr[0] "<para><emphasis strong='true'>Yksi avain tuotu:</emphasis></para>"
 msgstr[1] "<para><emphasis strong='true'>%1 avainta tuotu:</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4349,7 +4349,7 @@ msgid_plural "<para>%1 RSA keys imported.</para>"
 msgstr[0] "<para>Yksi RSA-avain tuotu.</para>"
 msgstr[1] "<para>%1 RSA-avainta tuotu.</para>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4357,7 +4357,7 @@ msgid_plural "<para>%1 keys unchanged.</para>"
 msgstr[0] "<para>Yksi muuttumaton avain.</para>"
 msgstr[1] "<para>%1 muuttumatonta avainta.</para>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4365,7 +4365,7 @@ msgid_plural "<para>%1 user IDs imported.</para>"
 msgstr[0] "<para>Tuotiin yksi käyttäjätunnus.</para>"
 msgstr[1] "<para>Tuotiin %1 käyttäjätunnusta.</para>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4373,7 +4373,7 @@ msgid_plural "<para>%1 subkeys imported.</para>"
 msgstr[0] "<para>Tuotiin yksi aliavain.</para>"
 msgstr[1] "<para>Tuotiin %1 aliavainta.</para>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4381,7 +4381,7 @@ msgid_plural "<para>%1 signatures imported.</para>"
 msgstr[0] "<para>Tuotiin yksi allekirjoitus.</para>"
 msgstr[1] "<para>Tuotiin %1 allekirjoitusta.</para>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4389,7 +4389,7 @@ msgid_plural "<para>%1 revocation certificates imported.</para>"
 msgstr[0] "<para>Tuotiin yksi mitätöintivarmenne.</para>"
 msgstr[1] "<para>Tuotiin %1 mitätöintivarmennetta.</para>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4397,7 +4397,7 @@ msgid_plural "<para>%1 secret keys processed.</para>"
 msgstr[0] "<para>Käsiteltiin yksi salainen avain.</para>"
 msgstr[1] "<para>Käsiteltiin %1 salaista avainta.</para>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4410,7 +4410,7 @@ msgstr[1] ""
 "<para><emphasis strong='true'>%1 salaista avainta tuotu.</emphasis></para>"
 
 # Tässä numero (%1) pitäisi oikeasti merkitä partitiiviin, mutta pääte vaihtelee
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4419,7 +4419,7 @@ msgstr[0] "<para>Yhtä salaista avainta ei muutettu.</para>"
 msgstr[1] "<para>%1 salaista avainta ei muutettu.</para>"
 
 # Tässä numero (%1) pitäisi oikeasti merkitä partitiiviin, mutta pääte vaihtelee
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4427,7 +4427,7 @@ msgid_plural "<para>%1 secret keys not imported.</para>"
 msgstr[0] "<para>Yhtä salaista avainta ei tuotu.</para>"
 msgstr[1] "<para>%1 salaista avainta ei tuotu.</para>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4442,54 +4442,54 @@ msgstr ""
 "sitä on muokattava (kaksoisnapsauttamalla) ja asetettava luottamus täydeksi "
 "tai äärettömäksi.</para>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr "%1: %2 <email>%3</email>"
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
 msgstr[0] "Uusi avain"
 msgstr[1] "Uusia avaimia"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
 msgstr[0] "Avain, jolla uusi käyttäjätunnus"
 msgstr[1] "Avaimia, joilla uusia käyttäjätunnuksia"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
 msgstr[0] "Avain, jolla uusi allekirjoitus"
 msgstr[1] "Avaimia, joilla uusia allekirjoituksia"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
 msgstr[0] "Avain, jolla uusia aliavaimia"
 msgstr[1] "Avaimia, joilla uusia aliavaimia"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
 msgstr[0] "Uusi yksityinen avain"
 msgstr[1] "Uusia yksityisiä avaimia"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

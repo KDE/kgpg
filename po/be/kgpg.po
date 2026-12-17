@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2008-05-02 13:34+0200\n"
 "Last-Translator: Siarhei Liantsevich <serzh.by@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -4266,7 +4266,7 @@ msgstr "Стварэнне ключа"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Стварыць сертыфікат водгуку для"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4276,14 +4276,14 @@ msgstr ""
 "Ключы не імпартаваныя...\n"
 "Праверце паведамленні аб памылках у часопісе"
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, fuzzy, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Ключы не імпартаваныя...\n"
 "Праверце паведамленні аб памылках у часопісе"
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4301,7 +4301,7 @@ msgstr[2] ""
 "<qt>Апрацавана %n ключа.<br></qt>\n"
 "<qt>Апрацавана %n ключоў.<br></qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4319,7 +4319,7 @@ msgstr[2] ""
 "<qt>%n ключа без ідэнтыфікатара.<br></qt>\n"
 "<qt>%n ключоў без ідэнтыфікатара.<br></qt>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4329,7 +4329,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4347,7 +4347,7 @@ msgstr[2] ""
 "<qt>Імпартавана %n ключа RSA.<br></qt>\n"
 "<qt>Імпартавана %n ключоў RSA.<br></qt>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4365,7 +4365,7 @@ msgstr[2] ""
 "<qt>%n ключа засталіся без змен.<br></qt>\n"
 "<qt>%n ключоў засталіся без змен.<br></qt>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4383,7 +4383,7 @@ msgstr[2] ""
 "<qt>Імпартавана %n ідэнтыфікатара карыстача.<br></qt>\n"
 "<qt>Імпартавана %n ідэнтыфікатараў карыстача.<br></qt>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4401,7 +4401,7 @@ msgstr[2] ""
 "<qt>Імпартавана %n падлучачы.<br></qt>\n"
 "<qt>Імпартавана %n подключей.<br></qt>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4419,7 +4419,7 @@ msgstr[2] ""
 "<qt>Імпартавана %n подпісы.<br></qt>\n"
 "<qt>Імпартавана %n подпісаў.<br></qt>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4428,7 +4428,7 @@ msgstr[0] "Стварыць сертыфікат водгуку для"
 msgstr[1] "Стварыць сертыфікат водгуку для"
 msgstr[2] "Стварыць сертыфікат водгуку для"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4446,7 +4446,7 @@ msgstr[2] ""
 "<qt>Апрацавана %n ключа.<br></qt>\n"
 "<qt>Апрацавана %n ключоў.<br></qt>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4457,7 +4457,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4475,7 +4475,7 @@ msgstr[2] ""
 "<qt>%n ключа засталіся без змен.<br></qt>\n"
 "<qt>%n ключоў засталіся без змен.<br></qt>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4493,7 +4493,7 @@ msgstr[2] ""
 "<qt>Імпартавана %n падлучачы.<br></qt>\n"
 "<qt>Імпартавана %n подключей.<br></qt>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, fuzzy, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4508,7 +4508,7 @@ msgstr ""
 "павінны яго адрэдагаваць (падвойная пстрычка на ключы) і ўсталяваць яго "
 "статут даверу як поўны або абсалютны.</qt>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, fuzzy, kde-kuit-format
 #| msgctxt "Name (Comment)"
 #| msgid "%1 (%2)"
@@ -4516,13 +4516,13 @@ msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1 (%2)"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, fuzzy, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
@@ -4530,7 +4530,7 @@ msgstr[0] "Ключы"
 msgstr[1] "Ключы"
 msgstr[2] "Ключы"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, fuzzy, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
@@ -4538,7 +4538,7 @@ msgstr[0] "Ключ больш не выкарыстоўваецца"
 msgstr[1] "Ключ больш не выкарыстоўваецца"
 msgstr[2] "Ключ больш не выкарыстоўваецца"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, fuzzy, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
@@ -4546,7 +4546,7 @@ msgstr[0] "Выдаліць подпіс"
 msgstr[1] "Выдаліць подпіс"
 msgstr[2] "Выдаліць подпіс"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
@@ -4554,7 +4554,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, fuzzy, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
@@ -4562,7 +4562,7 @@ msgstr[0] "Спіс зачыненых ключоў"
 msgstr[1] "Спіс зачыненых ключоў"
 msgstr[2] "Спіс зачыненых ключоў"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

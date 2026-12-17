@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2013-10-28 03:36+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -4268,7 +4268,7 @@ msgstr "%1 кілті жасалды"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "%1 кілті үшін күшін жою куәлігін құру"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The import result string has an unsupported format in line %1.<br /"
@@ -4281,14 +4281,14 @@ msgstr ""
 "Импортталған мәтінің %1 жолы танымайтын пішімінде.<br />Қосымша мәлімет үшін "
 "егжей-тегжейлі журналды қараңыз."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Кілт импортталған жоқ.<br />Қосымша мәлімет үшін егжей-тегжейлі журналды "
 "қараңыз."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>%1 key processed.</qt>"
 #| msgid_plural "<qt>%1 keys processed.</qt>"
@@ -4297,7 +4297,7 @@ msgid "<para>%1 key processed.</para>"
 msgid_plural "<para>%1 keys processed.</para>"
 msgstr[0] "<qt>%1 кілт өңделді.</qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One key without ID.</qt>"
 #| msgid_plural "<qt><br />%1 keys without ID.</qt>"
@@ -4306,7 +4306,7 @@ msgid "<para>One key without ID.</para>"
 msgid_plural "<para>%1 keys without ID.</para>"
 msgstr[0] "<qt>%1 кілт идентификаторсыз.</qt>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4314,7 +4314,7 @@ msgid_plural ""
 "<para><emphasis strong='true'>%1 keys imported:</emphasis></para>"
 msgstr[0] ""
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One RSA key imported.</qt>"
 #| msgid_plural "<qt><br />%1 RSA keys imported.</qt>"
@@ -4323,7 +4323,7 @@ msgid "<para>One RSA key imported.</para>"
 msgid_plural "<para>%1 RSA keys imported.</para>"
 msgstr[0] "<qt>%1 RSA кілт импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One key unchanged.</qt>"
 #| msgid_plural "<qt><br />%1 keys unchanged.</qt>"
@@ -4332,7 +4332,7 @@ msgid "<para>One key unchanged.</para>"
 msgid_plural "<para>%1 keys unchanged.</para>"
 msgstr[0] "<qt>%1 кілт өзгертілмеді.</qt>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One user ID imported.</qt>"
 #| msgid_plural "<qt><br />%1 user IDs imported.</qt>"
@@ -4341,7 +4341,7 @@ msgid "<para>One user ID imported.</para>"
 msgid_plural "<para>%1 user IDs imported.</para>"
 msgstr[0] "<qt>%1 пайдаланушының идентификаторы импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One subkey imported.</qt>"
 #| msgid_plural "<qt><br />%1 subkeys imported.</qt>"
@@ -4350,7 +4350,7 @@ msgid "<para>One subkey imported.</para>"
 msgid_plural "<para>%1 subkeys imported.</para>"
 msgstr[0] "<qt><br />%1 ішкі кілт импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One signature imported.</qt>"
 #| msgid_plural "<qt><br />%1 signatures imported.</qt>"
@@ -4359,7 +4359,7 @@ msgid "<para>One signature imported.</para>"
 msgid_plural "<para>%1 signatures imported.</para>"
 msgstr[0] "<qt><br />%1 қолтаңба импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One revocation certificate imported.</qt>"
 #| msgid_plural "<qt><br />%1 revocation certificates imported.</qt>"
@@ -4368,7 +4368,7 @@ msgid "<para>One revocation certificate imported.</para>"
 msgid_plural "<para>%1 revocation certificates imported.</para>"
 msgstr[0] "<qt><br />%1 күшін жою куәлік импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key processed.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys processed.</qt>"
@@ -4377,7 +4377,7 @@ msgid "<para>One secret key processed.</para>"
 msgid_plural "<para>%1 secret keys processed.</para>"
 msgstr[0] "<qt><br />%1 құпия кілт өңделді.</qt>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4386,7 +4386,7 @@ msgid_plural ""
 "<para><emphasis strong='true'>%1 secret keys imported.</emphasis></para>"
 msgstr[0] ""
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key unchanged.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys unchanged.</qt>"
@@ -4395,7 +4395,7 @@ msgid "<para>One secret key unchanged.</para>"
 msgid_plural "<para>%1 secret keys unchanged.</para>"
 msgstr[0] "<qt><br />%1 құпия кілт өзгертілмеген.</qt>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key not imported.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys not imported.</qt>"
@@ -4404,7 +4404,7 @@ msgid "<para>One secret key not imported.</para>"
 msgid_plural "<para>%1 secret keys not imported.</para>"
 msgstr[0] "<qt><br />%1 құпия кілт импортталды.</qt>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt><br /><b>You have imported a secret key.</b> <br />Please note that "
@@ -4423,7 +4423,7 @@ msgstr ""
 "қолдану үшін кілтті өңдеп (оны қос түртіп), оған \"толық\" не \"шексіз\" "
 "сенімін арту керек.</qt>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, fuzzy, kde-kuit-format
 #| msgctxt "Name: ID"
 #| msgid "%1: %2"
@@ -4431,43 +4431,43 @@ msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
 msgstr[0] "Жаңа кілттер"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
 msgstr[0] "Жаңа пайдаланушының идентификаторлы кілт(тер)"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
 msgstr[0] "Жаңа қолтаңбалы кілт(тер)"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
 msgstr[0] "Жаңа ішкі кілтері бар кілт(тер)"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
 msgstr[0] "Жаңа сырлы кілт(тер)"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

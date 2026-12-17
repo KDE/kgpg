@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2007-09-06 15:42+0545\n"
 "Last-Translator: Narayan Kumar Magar <narayan@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -4533,7 +4533,7 @@ msgstr "कुञ्जी उत्पति"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "यसका लागि खारेजी प्रमाणपत्र सिर्जना गर्नुहोस्"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "No key imported... \n"
@@ -4546,7 +4546,7 @@ msgstr ""
 "कुञ्जी आयात गरिएको छैन... \n"
 "बढी जानकारीका लागि विस्तृत लग जाँच गर्नुहोस्"
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, fuzzy, kde-format
 #| msgid ""
 #| "No key imported... \n"
@@ -4556,7 +4556,7 @@ msgstr ""
 "कुञ्जी आयात गरिएको छैन... \n"
 "बढी जानकारीका लागि विस्तृत लग जाँच गर्नुहोस्"
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>%1 key processed.<br></qt>"
 #| msgid_plural "<qt>%1 keys processed.<br></qt>"
@@ -4566,7 +4566,7 @@ msgid_plural "<para>%1 keys processed.</para>"
 msgstr[0] "<qt>%1 कुञ्जी प्रक्रिया गरियो<br></qt>"
 msgstr[1] "<qt>%1 कुञ्जी प्रक्रिया गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One key without ID.<br></qt>"
 #| msgid_plural "<qt>%1 keys without ID.<br></qt>"
@@ -4576,7 +4576,7 @@ msgid_plural "<para>%1 keys without ID.</para>"
 msgstr[0] "<qt>आईडी बिनाको एउटा कुञ्जी ।<br></qt>"
 msgstr[1] "<qt> आईडी बिनाको %1 कुञ्जी ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4585,7 +4585,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One RSA key imported.<br></qt>"
 #| msgid_plural "<qt>%1 RSA keys imported.<br></qt>"
@@ -4595,7 +4595,7 @@ msgid_plural "<para>%1 RSA keys imported.</para>"
 msgstr[0] "<qt>एउटा RSA कुञ्जी आयात गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 RSA कुञ्जी आयात गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One key unchanged.<br></qt>"
 #| msgid_plural "<qt>%1 keys unchanged.<br></qt>"
@@ -4605,7 +4605,7 @@ msgid_plural "<para>%1 keys unchanged.</para>"
 msgstr[0] "<qt>एउटा कुञ्जी परिवर्तन गरिएन ।<br></qt>"
 msgstr[1] "<qt>%1 कुञ्जी परिवर्तन गरिएन ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One user ID imported.<br></qt>"
 #| msgid_plural "<qt>%1 user IDs imported.<br></qt>"
@@ -4615,7 +4615,7 @@ msgid_plural "<para>%1 user IDs imported.</para>"
 msgstr[0] "<qt>एउटा प्रयोगकर्ता आईडी आयात गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 प्रयोगकर्ता आईडी आयात गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One subkey imported.<br></qt>"
 #| msgid_plural "<qt>%1 subkeys imported.<br></qt>"
@@ -4625,7 +4625,7 @@ msgid_plural "<para>%1 subkeys imported.</para>"
 msgstr[0] "<qt>एउटा सहायक कुञ्जी आयात गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 सहायक कुञ्जी आयात गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One signature imported.<br></qt>"
 #| msgid_plural "<qt>%1 signatures imported.<br></qt>"
@@ -4635,7 +4635,7 @@ msgid_plural "<para>%1 signatures imported.</para>"
 msgstr[0] "<qt>एउटा हस्ताक्षर आयात गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 हस्ताक्षर आयात गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One revocation certificate imported.<br></qt>"
 #| msgid_plural "<qt>%1 revocation certificates imported.<br></qt>"
@@ -4645,7 +4645,7 @@ msgid_plural "<para>%1 revocation certificates imported.</para>"
 msgstr[0] "<qt>एउटा खारेजी प्रमाणपत्र आयात गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 खारेजी प्रमाणपत्र आयात गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One secret key processed.<br></qt>"
 #| msgid_plural "<qt>%1 secret keys processed.<br></qt>"
@@ -4655,7 +4655,7 @@ msgid_plural "<para>%1 secret keys processed.</para>"
 msgstr[0] "<qt>एउटा गुप्त कुञ्जी प्रक्रिया गरियो ।<br></qt>"
 msgstr[1] "<qt>%1 गुप्त कुञ्जी प्रक्रिया गरियो ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4665,7 +4665,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One secret key unchanged.<br></qt>"
 #| msgid_plural "<qt>%1 secret keys unchanged.<br></qt>"
@@ -4675,7 +4675,7 @@ msgid_plural "<para>%1 secret keys unchanged.</para>"
 msgstr[0] "<qt>एउटा गुप्त कुञ्जी परिवर्तन गरिएन ।<br></qt>"
 msgstr[1] "<qt>%1 गुप्त कुञ्जी परिवर्तन गरिएन ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>One secret key not imported.<br></qt>"
 #| msgid_plural "<qt>%1 secret keys not imported.<br></qt>"
@@ -4685,7 +4685,7 @@ msgid_plural "<para>%1 secret keys not imported.</para>"
 msgstr[0] "<qt>एउटा गुप्त कुञ्जी आयात गरिएन ।<br></qt>"
 msgstr[1] "<qt>%1 गुप्त कुञ्जी आयात गरिएन ।<br></qt>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt><br><b>You have imported a secret key.</b> <br>Please note that "
@@ -4704,19 +4704,19 @@ msgstr ""
 "लागि यो गुप्त कुञ्जी पूर्ण रूपमा प्रयोग गर्न, तपाईँले कुञ्जी सम्पादन गर्नु (यसमा दोहोरो क्लिक "
 "गर्नुहोस्) पर्दछ यसको  विश्वासलाई पूर्ण अन्तिममा सेट गर्नुपर्दछ ।</qt>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, fuzzy, kde-format
 #| msgid "Sub Key"
 msgid "New Key"
@@ -4724,7 +4724,7 @@ msgid_plural "New Keys"
 msgstr[0] "सहायक कुञ्जी"
 msgstr[1] "सहायक कुञ्जी"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, fuzzy, kde-format
 #| msgid "Key is No Longer Used"
 msgid "Key with new User Id"
@@ -4732,7 +4732,7 @@ msgid_plural "Keys with new User Ids"
 msgstr[0] "कुञ्जी लामो प्रयोग भएको छैन"
 msgstr[1] "कुञ्जी लामो प्रयोग भएको छैन"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, fuzzy, kde-format
 #| msgid "Delete Sign&ature"
 msgid "Key with new Signatures"
@@ -4740,14 +4740,14 @@ msgid_plural "Keys with new Signatures"
 msgstr[0] "हस्ताक्षर मेट्नुहोस्"
 msgstr[1] "हस्ताक्षर मेट्नुहोस्"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
 msgstr[0] ""
 msgstr[1] ""
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, fuzzy, kde-format
 #| msgid "Private Key List"
 msgid "New Private Key"
@@ -4755,7 +4755,7 @@ msgid_plural "New Private Keys"
 msgstr[0] "व्यक्तिगत कुञ्जी सूची"
 msgstr[1] "व्यक्तिगत कुञ्जी सूची"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2014-04-02 22:46+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -4322,7 +4322,7 @@ msgstr "Slötel »%1« opstellt"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "Torüchroop-Zertifikaat för Slötel »%1« warrt opstellt."
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The import result string has an unsupported format in line %1.<br /"
@@ -4335,14 +4335,14 @@ msgstr ""
 "De Import-Resultaattekenkeed hett in Reeg %1 en nich ünnerstütt Formaat.<br /"
 ">Mehr Informatschonen gifft dat binnen dat Logbook."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "Keen Slötel importeert.<br />Mehr Informatschonen gifft dat binnen dat "
 "Logbook."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>%1 key processed.</qt>"
 #| msgid_plural "<qt>%1 keys processed.</qt>"
@@ -4352,7 +4352,7 @@ msgid_plural "<para>%1 keys processed.</para>"
 msgstr[0] "<qt>%1 Slötel verarbeidt.</qt>"
 msgstr[1] "<qt>%1 Slötels verarbeidt.</qt>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One key without ID.</qt>"
 #| msgid_plural "<qt><br />%1 keys without ID.</qt>"
@@ -4362,7 +4362,7 @@ msgid_plural "<para>%1 keys without ID.</para>"
 msgstr[0] "<qt><br />Een Slötel ahn ID.</qt>"
 msgstr[1] "<qt><br />%1 Slötels ahn ID.</qt>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4371,7 +4371,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One RSA key imported.</qt>"
 #| msgid_plural "<qt><br />%1 RSA keys imported.</qt>"
@@ -4381,7 +4381,7 @@ msgid_plural "<para>%1 RSA keys imported.</para>"
 msgstr[0] "<qt><br />Een RSA-Slötel importeert.</qt>"
 msgstr[1] "<qt><br />%1 RSA-Slötels importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One key unchanged.</qt>"
 #| msgid_plural "<qt><br />%1 keys unchanged.</qt>"
@@ -4391,7 +4391,7 @@ msgid_plural "<para>%1 keys unchanged.</para>"
 msgstr[0] "<qt><br />Bi een Slötel nix ännert.</qt>"
 msgstr[1] "<qt><br />Bi %1 Slötels nix ännert.</qt>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One user ID imported.</qt>"
 #| msgid_plural "<qt><br />%1 user IDs imported.</qt>"
@@ -4401,7 +4401,7 @@ msgid_plural "<para>%1 user IDs imported.</para>"
 msgstr[0] "<qt><br />Een Bruker-ID importeert.</qt>"
 msgstr[1] "<qt><br />%1 Bruker-IDs importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One subkey imported.</qt>"
 #| msgid_plural "<qt><br />%1 subkeys imported.</qt>"
@@ -4411,7 +4411,7 @@ msgid_plural "<para>%1 subkeys imported.</para>"
 msgstr[0] "<qt><br />Een Ünnerslötel importeert.</qt>"
 msgstr[1] "<qt><br />%1 Ünnerslötels importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One signature imported.</qt>"
 #| msgid_plural "<qt><br />%1 signatures imported.</qt>"
@@ -4421,7 +4421,7 @@ msgid_plural "<para>%1 signatures imported.</para>"
 msgstr[0] "<qt><br />Een Ünnerschrift importeert.</qt>"
 msgstr[1] "<qt><br />%1 Ünnerschriften importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One revocation certificate imported.</qt>"
 #| msgid_plural "<qt><br />%1 revocation certificates imported.</qt>"
@@ -4431,7 +4431,7 @@ msgid_plural "<para>%1 revocation certificates imported.</para>"
 msgstr[0] "<qt><br />Een Torüchroop-Zertifikaat importeert.</qt>"
 msgstr[1] "<qt><br />%1 Torüchroop-Zertifikaten importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key processed.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys processed.</qt>"
@@ -4441,7 +4441,7 @@ msgid_plural "<para>%1 secret keys processed.</para>"
 msgstr[0] "<qt><br />Een Privaatslötel verarbeidt.</qt>"
 msgstr[1] "<qt><br />%1 Privaatslötels verarbeidt.</qt>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4451,7 +4451,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key unchanged.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys unchanged.</qt>"
@@ -4461,7 +4461,7 @@ msgid_plural "<para>%1 secret keys unchanged.</para>"
 msgstr[0] "<qt><br />Bi een Privaatslötel nix ännert.</qt>"
 msgstr[1] "<qt><br />Bi %1 Privaatslötels nix ännert.</qt>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, fuzzy, kde-kuit-format
 #| msgid "<qt><br />One secret key not imported.</qt>"
 #| msgid_plural "<qt><br />%1 secret keys not imported.</qt>"
@@ -4471,7 +4471,7 @@ msgid_plural "<para>%1 secret keys not imported.</para>"
 msgstr[0] "<qt><br />Een Privaatslötel nich importeert.</qt>"
 msgstr[1] "<qt><br />%1 Privaatslötels nich importeert.</qt>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<qt><br /><b>You have imported a secret key.</b> <br />Please note that "
@@ -4491,7 +4491,7 @@ msgstr ""
 "Du em eerst bewerken (dubbelklick em) un sien Totroen op \"Vull\" oder "
 "\"Büterst\" setten.</qt>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, fuzzy, kde-kuit-format
 #| msgctxt "%1 is the key id, %2 is the name and comment of the key or uid"
 #| msgid "%1: %2"
@@ -4499,48 +4499,48 @@ msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr ""
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
 msgstr[0] "Nieg Slötel"
 msgstr[1] "Nieg Slötels"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
 msgstr[0] "Slötel mit nieg Bruker-ID"
 msgstr[1] "Slötels mit nieg Bruker-ID"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
 msgstr[0] "Slötel mit nieg Ünnerschriften"
 msgstr[1] "Slötels mit nieg Ünnerschriften"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
 msgstr[0] "Slötel mit nieg Ünnerslötels"
 msgstr[1] "Slötels mit nieg Ünnerslötels"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
 msgstr[0] "Nieg Privaatslötel"
 msgstr[1] "Nieg Privaatslötels"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"

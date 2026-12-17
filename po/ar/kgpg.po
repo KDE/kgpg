@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgpg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-08-10 17:52+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -4361,7 +4361,7 @@ msgstr "ولد مفتاح %1"
 msgid "Generating Revocation Certificate for key %1"
 msgstr "ينشئ شهادة إلغاء للمفتاح %1"
 
-#: transactions/kgpgimport.cpp:117
+#: transactions/kgpgimport.cpp:119
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4371,13 +4371,13 @@ msgstr ""
 "تحتوي سلسلة نتيجة الاستيراد على تنسيق غير مدعوم في السطر %1.<nl/>يرجى "
 "الاطلاع على السجل التفصيلي لمزيد من المعلومات."
 
-#: transactions/kgpgimport.cpp:121
+#: transactions/kgpgimport.cpp:123
 #, kde-format
 msgid "No key imported.<br />Please see the detailed log for more information."
 msgstr ""
 "لم يستورد أي مفتاح. <br />يرجى الاطلاع على السجل المفصل لمزيد من المعلومات."
 
-#: transactions/kgpgimport.cpp:123
+#: transactions/kgpgimport.cpp:125
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>%1 key processed.</para>"
@@ -4389,7 +4389,7 @@ msgstr[3] "<para>عُولجت %1 مفاتيح.</para>"
 msgstr[4] "<para>عُولج %1 مفتاحًا.</para>"
 msgstr[5] "<para>عُولج %1 مفتاح.</para>"
 
-#: transactions/kgpgimport.cpp:126
+#: transactions/kgpgimport.cpp:128
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key without ID.</para>"
@@ -4401,7 +4401,7 @@ msgstr[3] "<para>%1 مفاتيح دون معرّف.</para>"
 msgstr[4] "<para>%1 مفتاحًا دون معرّف.</para>"
 msgstr[5] "<para>%1 مفتاح دون معرّف.</para>"
 
-#: transactions/kgpgimport.cpp:128
+#: transactions/kgpgimport.cpp:130
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
@@ -4414,7 +4414,7 @@ msgstr[3] "<para><emphasis strong='true'>استورد %1 مفاتيح:</emphasis
 msgstr[4] "<para><emphasis strong='true'>استورد %1 مفتاحًا:</emphasis></para>"
 msgstr[5] "<para><emphasis strong='true'>استورد %1 مفتاح:</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:130
+#: transactions/kgpgimport.cpp:132
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One RSA key imported.</para>"
@@ -4426,7 +4426,7 @@ msgstr[3] "<para>استورد %1 مفاتيح RSA.</para>"
 msgstr[4] "<para>استورد %1 مفتاح RSA.</para>"
 msgstr[5] "<para>استورد %1 مفتاح RSA.</para>"
 
-#: transactions/kgpgimport.cpp:132
+#: transactions/kgpgimport.cpp:134
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One key unchanged.</para>"
@@ -4438,7 +4438,7 @@ msgstr[3] "<para>%1 مفاتيح واحد لم تتغير.</para>"
 msgstr[4] "<para>%1 مفتاحًا واحد لم تتغير.</para>"
 msgstr[5] "<para>%1 مفتاح واحد لم تتغير.</para>"
 
-#: transactions/kgpgimport.cpp:134
+#: transactions/kgpgimport.cpp:136
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One user ID imported.</para>"
@@ -4450,7 +4450,7 @@ msgstr[3] "<para>استورد %1 معرفات مستخدم.</para>"
 msgstr[4] "<para>استورد %1 معرف مستخدم.</para>"
 msgstr[5] "<para>استورد %1 معرف مستخدم.</para>"
 
-#: transactions/kgpgimport.cpp:136
+#: transactions/kgpgimport.cpp:138
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One subkey imported.</para>"
@@ -4462,7 +4462,7 @@ msgstr[3] "<para>استورد %1 مفاتيح فرعية.</para>"
 msgstr[4] "<para>استورد %1 مفتاحًا فرعيًا.</para>"
 msgstr[5] "<para>استورد %1 مفتاح فرعي.</para>"
 
-#: transactions/kgpgimport.cpp:138
+#: transactions/kgpgimport.cpp:140
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One signature imported.</para>"
@@ -4474,7 +4474,7 @@ msgstr[3] "<para>استورد %1 تواقيع.</para>"
 msgstr[4] "<para>استورد %1 توقيعًا.</para>"
 msgstr[5] "<para>استورد %1 توقيع.</para>"
 
-#: transactions/kgpgimport.cpp:140
+#: transactions/kgpgimport.cpp:142
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One revocation certificate imported.</para>"
@@ -4486,7 +4486,7 @@ msgstr[3] "<para>استورد %1 شهادات سحب الترخيص.</para>"
 msgstr[4] "<para>استورد %1 شهادة سحب الترخيص.</para>"
 msgstr[5] "<para>استورد %1 شهادة سحب الترخيص.</para>"
 
-#: transactions/kgpgimport.cpp:142
+#: transactions/kgpgimport.cpp:144
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key processed.</para>"
@@ -4498,7 +4498,7 @@ msgstr[3] "<para>عُولجت %1 مفاتيح سرية.</para>"
 msgstr[4] "<para>عُولج %1 مفتاحًا سريًا.</para>"
 msgstr[5] "<para>عُولج %1 مفتاح سري.</para>"
 
-#: transactions/kgpgimport.cpp:144
+#: transactions/kgpgimport.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4518,7 +4518,7 @@ msgstr[4] ""
 msgstr[5] ""
 "<para><emphasis strong='true'>استورد %1 مفتاح سري.</emphasis></para>"
 
-#: transactions/kgpgimport.cpp:146
+#: transactions/kgpgimport.cpp:148
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key unchanged.</para>"
@@ -4530,7 +4530,7 @@ msgstr[3] "<para>لم تتغيّر %1 مفاتيح سرّيّة.</para>"
 msgstr[4] "<para>لم يتغيّر %1 مفتاحًا سرّيًّا.</para>"
 msgstr[5] "<para>لم يتغيّر %1 مفتاح سرّيّ.</para>"
 
-#: transactions/kgpgimport.cpp:148
+#: transactions/kgpgimport.cpp:150
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>One secret key not imported.</para>"
@@ -4542,7 +4542,7 @@ msgstr[3] "<para>لم يُستورد %1 مفاتيح سرّيّة.</para>"
 msgstr[4] "<para>لم يُستورد %1 مفتاحًا سريًا.</para>"
 msgstr[5] "<para>لم يُستورد %1 مفتاح سري.</para>"
 
-#: transactions/kgpgimport.cpp:151
+#: transactions/kgpgimport.cpp:153
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4556,19 +4556,19 @@ msgstr ""
 "لهذا المفتاح السري للتوقيع والتعمية، يجب عليك تحرير المفتاح (النقر المزدوج "
 "فوقه) وتعيين ثقته إلى ثقة كاملة أو ثقة غير محدودة.</para>"
 
-#: transactions/kgpgimport.cpp:175
+#: transactions/kgpgimport.cpp:177
 #, kde-kuit-format
 msgctxt "@item ID: Name"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: transactions/kgpgimport.cpp:177
+#: transactions/kgpgimport.cpp:179
 #, kde-kuit-format
 msgctxt "@item ID: Name <Email>"
 msgid "%1: %2 <email>%3</email>"
 msgstr "%1: %2 <email>%3</email>"
 
-#: transactions/kgpgimport.cpp:221
+#: transactions/kgpgimport.cpp:223
 #, kde-format
 msgid "New Key"
 msgid_plural "New Keys"
@@ -4579,7 +4579,7 @@ msgstr[3] "مفاتيح جديدة"
 msgstr[4] "مفاتيح جديدة"
 msgstr[5] "مفاتيح جديدة"
 
-#: transactions/kgpgimport.cpp:224
+#: transactions/kgpgimport.cpp:226
 #, kde-format
 msgid "Key with new User Id"
 msgid_plural "Keys with new User Ids"
@@ -4590,7 +4590,7 @@ msgstr[3] "مفاتيح بمعرفات مستخدم جديدة"
 msgstr[4] "مفاتيح بمعرفات مستخدم جديدة"
 msgstr[5] "مفاتيح بمعرفات مستخدم جديدة"
 
-#: transactions/kgpgimport.cpp:227
+#: transactions/kgpgimport.cpp:229
 #, kde-format
 msgid "Key with new Signatures"
 msgid_plural "Keys with new Signatures"
@@ -4601,7 +4601,7 @@ msgstr[3] "مفاتيح بتواقيع جديدة"
 msgstr[4] "مفاتيح بتواقيع جديدة"
 msgstr[5] "مفاتيح بتواقيع جديدة"
 
-#: transactions/kgpgimport.cpp:230
+#: transactions/kgpgimport.cpp:232
 #, kde-format
 msgid "Key with new Subkeys"
 msgid_plural "Keys with new Subkeys"
@@ -4612,7 +4612,7 @@ msgstr[3] "مفاتيح بمفاتيح فرعية جديدة"
 msgstr[4] "مفتاحا بمفاتيح فرعية جديدة"
 msgstr[5] "مفتاح بمفاتيح فرعية جديدة"
 
-#: transactions/kgpgimport.cpp:233
+#: transactions/kgpgimport.cpp:235
 #, kde-format
 msgid "New Private Key"
 msgid_plural "New Private Keys"
@@ -4623,7 +4623,7 @@ msgstr[3] "مفاتيح خاصة جديدة"
 msgstr[4] "مفتاحا خاصا جديدا"
 msgstr[5] "مفتاح خاص جديد"
 
-#: transactions/kgpgimport.cpp:249
+#: transactions/kgpgimport.cpp:251
 #, kde-format
 msgid "Unchanged Key"
 msgid_plural "Unchanged Keys"
