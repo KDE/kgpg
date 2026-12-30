@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdeutils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 03:15+0000\n"
-"PO-Revision-Date: 2026-12-05 21:31+0300\n"
+"PO-Revision-Date: 2026-12-30 00:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,12 +25,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serkan Arıkuşu, Görkem ÇETİN, Emir SARI"
+msgstr "Serkan ARIKUŞU, Görkem ÇETİN, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -2400,7 +2400,7 @@ msgid ""
 msgstr ""
 "<qt>Aşağıdaki anahtarı imzalamak üzeresiniz: <br /><br />%1<br />Kimlik: "
 "%2<br />Parmak izi: <br /><b>%3</b>.<br /><br />Başka birisinin "
-"iletişiminize dahil olmadığından emin olmak için anahtarın parmak izini "
+"iletişiminize dâhil olmadığından emin olmak için anahtarın parmak izini "
 "telefonla veya anahtar sahibi ile görüşerek denetlemelisiniz.</qt>"
 
 #: keysmanager.cpp:1793
@@ -2413,7 +2413,7 @@ msgid ""
 msgstr ""
 "<qt>Aşağıdaki anahtarı imzalamak üzeresiniz: <br /><br />%1 (%2)<br /"
 ">Kimlik: %3<br />Parmak izi: <br /><b>%4</b>.<br /><br />Başka birisinin "
-"iletişiminize dahil olmadığından emin olmak için anahtarın parmak izini "
+"iletişiminize dâhil olmadığından emin olmak için anahtarın parmak izini "
 "telefonla veya anahtar sahibi ile görüşerek denetlemelisiniz.</qt>"
 
 #: keysmanager.cpp:1808 keysmanager.cpp:1892 kgpgfirstassistant.cpp:275
@@ -2457,7 +2457,7 @@ msgid ""
 msgstr ""
 "<qt>Aşağıdaki kullanıcı kimliğini imzalamak üzeresiniz:<br /><br />%1<br /"
 ">Kimlik: %2<br />Parmak izi:<br /><b>%3</b>.<br /><br />Başka birisinin "
-"iletişiminize dahil olmadığından emin olmak için anahtarın parmak izini "
+"iletişiminize dâhil olmadığından emin olmak için anahtarın parmak izini "
 "telefonla veya anahtar sahibi ile buluşarak denetlemelisiniz.</qt>"
 
 #: keysmanager.cpp:1876
@@ -2470,7 +2470,7 @@ msgid ""
 msgstr ""
 "<qt>Aşağıdaki kullanıcı kimliğini imzalamak üzeresiniz:<br /><br />%1 "
 "(%2)<br />Kimlik: %3<br />Parmak izi:<br /><b>%4</b>.<br /><br />Başka "
-"birisinin iletişiminize dahil olmadığından emin olmak için anahtarın parmak "
+"birisinin iletişiminize dâhil olmadığından emin olmak için anahtarın parmak "
 "izini telefonla veya anahtar sahibi ile buluşarak denetlemelisiniz.</qt>"
 
 #: keysmanager.cpp:1902
